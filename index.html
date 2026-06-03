@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Portal</title>
+</head>
+<body>
+    <form id="signUpForm" >
+        <h3>Signup Portal</h3>
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder="Username">
+            <span class="error-message" id="usernameError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" name="email" id="email" placeholder="email">
+            <span class="error-message" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Password">
+            <span class="error-message" id="passwordError"></span>
+        </div>
+
+        <div class="form-group">
+            checkbox: <input type="checkbox" name="terms" id="terms">
+            <label for="terms">I agree to the terms and conditions</label>
+            <span class="error-message" id="termsError"></span>
+
+          </div>
+
+
+        <button type="submit">Sign Up</button>
+    </form>
+
+    <button id="resend">Resend Verification </button>
+
+    <hr>
+    <h2> Synchronous Programming</h2>
+    <button id="runButton">Run Synchronous Code</button>
+    <div id="syncOutput"></div>
+
+
+    <h2>Student Database</h2>
+    <button id="fetchBtn">Fetch Students</button>
+    <div id="studentOutput"></div>
+  
+
+    <script src="validate.js"></script>
+    <script src="async.js"></script>
+</body>
+</html>
